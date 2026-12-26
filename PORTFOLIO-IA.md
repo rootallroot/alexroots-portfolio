@@ -40,3 +40,11 @@ HOME — Interactive Card Drawing
 
 ## 划分依据
 按主要交付成果划分。WarmStone / MindJourney 有论文但具备产品原型，归 Projects；AI NPC+ Gaming 主要展示实验设计、数据分析与研究发现，归 Research。
+
+## 设计概念（2026-12-26，视觉暂定待精修）
+以足球球员收藏卡和抽卡游戏为灵感，把作品集浏览做成游戏化探索：
+- 首页：鼠标控制一只手绘的手，从洗好的卡牌中抽取个人球员卡（DRAW CARD）
+- 球员卡：国籍 CN / 学校 NYU / 年龄 24 / 个人照片；能力值区域改为导航菜单（01 About / 02 Projects / 03 Research / 04 Contact）
+- 点击菜单后球员卡缩小移至左侧，右侧展开纸质档案（文件夹标签页 Profile/Projects/Research/Contact），项目以卡片网格展示，可切换 Cards/List，分页浏览
+- 视觉：黑白复古摄影、手绘线条、印章字体、真实纸张纹理、实体卡牌交互动效
+- 参考图：Re 提供的两张概念图（首页抽卡 + Projects 档案页）
