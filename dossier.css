@@ -10,7 +10,7 @@
   --cream:#f3ead6;
   --hand:'Archivo Black', Impact, sans-serif;
   --stamp:'Special Elite', monospace;
-  --serif:Calibri, 'Segoe UI', Arial, sans-serif;
+  --serif:'Courier Prime', 'Courier New', monospace;
   --mono:'IBM Plex Mono', ui-monospace, monospace;
 }
 
@@ -215,8 +215,8 @@ body.open .right{display:flex}
   position:relative;
   overflow:hidden;
   background:
-    radial-gradient(circle at 18% 22%, rgba(120,90,50,.07), transparent 18%),
-    radial-gradient(circle at 82% 74%, rgba(120,90,50,.05), transparent 16%),
+    linear-gradient(rgba(235,226,204,.55), rgba(226,214,186,.55)),
+    url('paper.jpg') center/cover no-repeat,
     linear-gradient(180deg, #ebe2cc, #e2d6ba 70%, #d8ccb0);
   box-shadow:inset 0 0 28px rgba(90,70,40,.08);
 }
@@ -445,3 +445,8 @@ h2.section-title{
 
 .back-btn{font-family:var(--mono);font-size:13px;letter-spacing:.08em;background:transparent;border:1.5px solid #5a4c38;color:inherit;padding:6px 14px;margin-bottom:14px;cursor:pointer}
 .back-btn:hover{background:#5a4c38;color:#f7f1e4}
+
+.stage{filter:saturate(.82) contrast(1.02)}
+body:after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");}
+.print img{filter:saturate(.85)}
