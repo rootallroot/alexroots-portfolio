@@ -615,3 +615,21 @@ cardScene.addEventListener("mouseleave", () => {
   card3d.style.transition = "";
   card3d.style.transform = "";
 });
+
+// Click any photo to enlarge
+const lightbox = document.createElement("div");
+lightbox.className = "lightbox";
+lightbox.innerHTML = '<img alt="">';
+document.body.appendChild(lightbox);
+lightbox.addEventListener("click", () => lightbox.classList.remove("on"));
+document.addEventListener("click", (e) => {
+  const img = e.target.closest(".print img");
+  if (!img) return;
+  e.stopPropagation();
+  e.preventDefault();
+  lightbox.querySelector("img").src = img.src;
+  lightbox.classList.add("on");
+}, true);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") lightbox.classList.remove("on");
+});
