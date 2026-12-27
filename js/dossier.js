@@ -4,7 +4,7 @@ const PROJECTS = [
     title: "WarmStone",
     tag: "Digital Life Lab · ACM C&C 2026",
     img: "a00f3f01.jpg",
-    blurb: "Ceramics for everyday calm.",
+    blurb: "Personalized ceramic objects for stress relief through touch.",
     href: "projects/warm-stone.html",
     lede: "Personalized ceramics, co-designed with participants, that support everyday emotion regulation through touch.",
     body: [
@@ -19,7 +19,7 @@ const PROJECTS = [
     title: "MindJourney",
     tag: "Digital Life Lab · IMWUT",
     img: "5f73e4cf.jpg",
-    blurb: "AI journaling for reflection.",
+    blurb: "AI journaling app that generates reflection prompts from photos and notes.",
     href: "projects/mind-journey.html",
     lede: "An AI journaling tool that turns photos and notes into personalized prompts for reflection.",
     body: [
@@ -33,7 +33,7 @@ const PROJECTS = [
     title: "SKIPPIN'",
     tag: "NYU ITP · Winter Show 2026",
     img: "skippin-main.jpg",
-    blurb: "Skip a stone, heal a worry.",
+    blurb: "Embodied stone-skipping game with a sensor stone controller.",
     href: "projects/skippin.html",
     lede: "Throw a real stone, and each ripple adds a tree ring that slowly wraps a written worry.",
     body: [
@@ -48,7 +48,7 @@ const PROJECTS = [
     title: "The Clock",
     tag: "Interactive Installation · NYU ITP Hypercinema",
     img: "the-clock-cover.jpg",
-    blurb: "Turn the clock, visit home.",
+    blurb: "Installation that projects your silhouette into four distant cities.",
     href: "https://app.notion.com/p/Final-Anytime-Anywhere-The-Clock-43895f6db732803f948fe0fe0553d1db",
     lede: "Turn a physical clock hand and step, as a glowing silhouette, into another city.",
     body: [
@@ -63,7 +63,7 @@ const PROJECTS = [
     title: "Offside Dream",
     tag: "Game Projects",
     img: "33133eec.jpg",
-    blurb: "Women's football, your choices.",
+    blurb: "AI narrative game about a women's football team.",
     href: "projects/offside-dream.html",
     lede: "An AI-driven women's football narrative game where your choices shape teammates, matches and story.",
     body: [
@@ -76,7 +76,7 @@ const PROJECTS = [
     title: "Answer Campus",
     tag: "Narrative Game · NERDLab, University of Miami",
     img: "answer-campus-2.jpg",
-    blurb: "First year, difficult conversations.",
+    blurb: "Narrative game about social pressure in the first year of college.",
     href: "https://nerdlab.itch.io/answer-campus",
     lede: "A branching narrative game about identity, belonging and the difficult conversations of first-year college life.",
     body: [
@@ -91,7 +91,7 @@ const PROJECTS = [
     title: "Digital Ukulele",
     tag: "Physical Computing · NYU ITP",
     img: "ukulele-cover.jpeg",
-    blurb: "A playable electronic ukulele.",
+    blurb: "Electronic ukulele built with Arduino and p5.js.",
     href: "https://vimeo.com/1258117895",
     lede: "A playable electronic ukulele with button strings and a sliding pitch control, built with Arduino and p5.js.",
     body: [
@@ -106,7 +106,7 @@ const PROJECTS = [
     title: "Waste !t",
     tag: "Product · NYU UXC Designathon 2026",
     img: "waste!t_cover.png",
-    blurb: "Waste time, beautifully.",
+    blurb: "Anti-productivity web prototype for time spent waiting online.",
     href: "https://waste-your-way.base44.app/",
     lede: "An anti-productivity web prototype that turns waiting time into playful interaction.",
     body: [
@@ -121,7 +121,7 @@ const PROJECTS = [
     title: "Winter Show Poster",
     tag: "Visual Design · NYU ITP/IMA",
     img: "wintershow_posters_collection.png",
-    blurb: "Pigeons peering at the show.",
+    blurb: "Official poster and campaign visuals for ITP Winter Show 2026.",
     href: "https://app.notion.com/p/Winter-Show-2026-Poster-43a95f6db73280809c8df79ce1421959",
     lede: "The official poster for NYU ITP/IMA Winter Show 2026: pigeons peering in at the show.",
     body: [
@@ -295,9 +295,9 @@ function renderProfile(spread) {
       left: `<p class="kicker">01 · Player Profile</p>
         <h2 class="section-title">About Me</h2>
         <div class="rule"></div>
-        <p class="body-copy">Hi! I'm Alex. I'm mainly focused on Human–Computer Interaction, especially game interaction. With a background in Entertainment Communication Science and a growing curiosity for AI and sensor-based input, I enjoy creating experiments that respond to how people move and express themselves.</p>
-        <p class="body-copy">This portfolio is a snapshot of those explorations: small prototypes, game ideas, and interactive moments that try to make digital systems feel a little more human.</p>
-        <p class="body-copy">Football player. Founder of Phoenix Football Club, the first Asian women's football community in the Netherlands. Former UNNC Football Varsity Team Captain.</p>`,
+        <p class="body-copy">Hi, I'm Alex. I study HCI at NYU ITP and make games and interactive things people can touch, move with, and feel something from.</p>
+        <p class="body-copy">Before New York: Communication Science at the University of Amsterdam, research at the Digital Life Lab.</p>
+        <p class="body-copy">Also a footballer. I founded Phoenix Football Club, the first Asian women's football community in the Netherlands.</p>`,
       right: `<p class="kicker">Education · Field notes</p>
         <h2 class="section-title">A glimpse of my life</h2>
         <div class="rule"></div>

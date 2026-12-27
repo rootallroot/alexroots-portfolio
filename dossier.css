@@ -10,7 +10,7 @@
   --cream:#f3ead6;
   --hand:'Caveat', cursive;
   --stamp:'Special Elite', monospace;
-  --serif:'Libre Baskerville', Georgia, serif;
+  --serif:Calibri, 'Segoe UI', Arial, sans-serif;
   --mono:'IBM Plex Mono', ui-monospace, monospace;
 }
 
@@ -320,7 +320,7 @@ h2.section-title{
   letter-spacing:.03em;
   margin:2px 0 4px;
 }
-.entry p{font-size:13px;line-height:1.4;color:#3d362c;font-style:italic}
+.entry p{font-size:13px;line-height:1.4;color:#3d362c;}
 .entry .meta{margin-top:6px}
 
 .photo-row{
