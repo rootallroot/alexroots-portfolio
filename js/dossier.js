@@ -461,8 +461,7 @@ function drawCard() {
   scene.removeAttribute("role");
   scene.removeAttribute("tabindex");
   scene.setAttribute("aria-label", "Alex Zhou player card");
-  document.querySelector(".draw-hint small").textContent = "click a menu on the card";
-  document.body.classList.add("ready");
+  window.setTimeout(openDossier, reduceMotion ? 0 : 1100);
 }
 
 function openDossier() {
@@ -559,12 +558,9 @@ function spreadCountFor(section) {
 }
 
 function chooseSection(section) {
-  if (!state.drawn) { drawCard(); return; }
+  if (!state.drawn) drawCard();
   if (!state.open) {
     openDossier();
-    setSection(section);
-    paint();
-    return;
   }
   if (state.section === section && state.view === "list" && state.spread === 0) {
     paint();
