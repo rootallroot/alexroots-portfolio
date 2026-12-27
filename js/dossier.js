@@ -42,7 +42,7 @@ const PROJECTS = [
       "A stone housing an Arduino Nano 33 IoT (IMU + Bluetooth) senses throw force, tilt and spin. A p5.js river and tree visualization responds in real time, linking the gesture of skipping stones to the slow time of tree rings."
     ],
     extra: { label: "Process blog", href: "https://app.notion.com/p/pcomp-Shape-of-Healing-42b95f6db73280e1990eed418021b881", text: "Shape of Healing — build log" },
-    gallery: ["skippin-main.jpg", "skippin-setup.jpg", "skippin-visual.jpg"]
+    gallery: ["skippin-main.jpg", "vimeo:1258119510", "skippin-setup.jpg", "skippin-visual.jpg"]
   },  {
     id: "P04",
     title: "The Clock",
