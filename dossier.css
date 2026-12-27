@@ -67,7 +67,7 @@ body.open .stage{
 body.open .left{align-items:flex-start;padding:18px 18px 8px 8px}
 
 .draw-hint{
-  position:absolute;left:50%;top:18%;
+  position:absolute;left:50%;top:6%;z-index:30;
   transform:translateX(-50%) rotate(-4deg);
   text-align:center;color:#f4ead4;
   font-family:var(--hand);font-size:clamp(36px,4.4vw,58px);
