@@ -1,12 +1,39 @@
 const PROJECTS = [
   {
     id: "P01",
+    title: "Warm Stone",
+    tag: "Digital Life Lab",
+    img: "a00f3f01.jpg",
+    blurb: "Research-through-design: how personalized ceramic objects support everyday stress relief through tactile interaction. Accepted to ACM C&C 2026.",
+    href: "projects/warm-stone.html",
+    lede: "Personalized ceramics, co-designed with participants, that support everyday emotion regulation through touch.",
+    body: [
+      "Warm Stone explores personalized ceramics as everyday companions for stress relief.",
+      "Through participatory design, the project studies how touch, material, and making can support emotion regulation in ordinary moments."
+    ],
+    gallery: ["a00f3f01.jpg", "24d76c3a.jpg", "5d11ddc9.jpg", "fb7d48a7.jpg", "07102c1c.jpg", "c89d1616.jpg", "7dee870e.jpg"]
+  },
+  {
+    id: "P02",
+    title: "Mind Journey",
+    tag: "Digital Life Lab",
+    img: "5f73e4cf.jpg",
+    blurb: "A multimodal LLM-powered reflective journaling tool generating personalized prompts from photos and notes.",
+    href: "projects/mind-journey.html",
+    lede: "An AI journaling tool that turns photos and notes into personalized prompts for reflection.",
+    body: [
+      "Mind Journey helps young adults reflect by combining photographs, written notes, and multimodal language models.",
+      "The prototype generates personalized prompts from what a person has already captured, treating the journal as a conversation with one's own archive."
+    ],
+    gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
+  },  {
+    id: "P03",
     title: "SKIPPIN'",
     tag: "NYU ITP · Winter Show 2026",
     img: "skippin-main.jpg",
     blurb: "An embodied stone-skipping game: throw a real stone, and each ripple adds a tree ring that slowly wraps a written worry. With Amanda Wang.",
     href: "projects/skippin.html",
-    lede: "An embodied stone-skipping game about worry and healing: write a worry into a tree, then throw a real stone — each bounce ripples across the water and adds a growth ring that slowly wraps the scar.",
+    lede: "Throw a real stone, and each ripple adds a tree ring that slowly wraps a written worry.",
     body: [
       "Exhibited at NYU ITP Winter Show 2026 (Dec 18–19, 2026). Created with Amanda Wang for Intro to Physical Computing.",
       "The player names a tree and writes a worry or secret into its trunk, where the words morph into an abstract scar. Holding a real stone controller, they swing and release three throws. Each bounce sends ripples across a projected river and adds a ring to the tree; ring by ring, the scar is gradually enclosed — not erased, but carried. Every player's tree joins a shared forest of pain and healing.",
@@ -14,45 +41,14 @@ const PROJECTS = [
     ],
     extra: { label: "Process blog", href: "https://app.notion.com/p/pcomp-Shape-of-Healing-42b95f6db73280e1990eed418021b881", text: "Shape of Healing — build log" },
     gallery: ["skippin-main.jpg", "skippin-setup.jpg", "skippin-visual.jpg"]
-  },
-  {
-    id: "P02",
-    title: "Offside Dream",
-    tag: "Game Projects",
-    img: "33133eec.jpg",
-    blurb: "An AI-driven narrative game that analyzes player input to shape relational decision-making in the context of women's football and structural inequality.",
-    href: "projects/offside-dream.html",
-    lede: "An AI-driven narrative game that analyzes player input to shape relational decision-making in the context of women's football and structural inequality.",
-    body: [
-      "Offside Dream places the player inside a women's football story where conversation, loyalty, and match decisions change how teammates relate to one another.",
-      "The work uses AI-driven narrative response to examine structural inequality on and off the pitch, and how player choices can open or close relational paths."
-    ],
-    gallery: ["33133eec.jpg", "ef8e20d8.jpg", "4951d063.jpg", "6cda9007.jpg", "5d464cf6.jpg", "86d91489.jpg", "1bfd6acd.jpg", "44943da6.jpg", "3eafa2e4.jpg", "f2559bee.jpg", "19faa287.jpg", "7a7a4d8d.jpg"]
-  },
-  {
-    id: "P03",
-    title: "Answer Campus",
-    tag: "Narrative Game · NERDLab, University of Miami",
-    img: "answer-campus-2.jpg",
-    blurb: "It's your first year of college. Can you make friends while navigating difficult conversations?",
-    href: "https://nerdlab.itch.io/answer-campus",
-    lede: "A branching narrative game about identity, belonging and college life. As Narrative & System Designer for Chapter 2, I turned psychology research on social pressure and coping into playable decision mechanics.",
-    body: [
-      "Players step into their first year of college and choose how to respond in uncomfortable conversations, from hallway encounters to classroom icebreakers, around stereotypes, microaggressions and social pressure.",
-      "My research on student mental health and coping strategies became the game's core system: avoidance, problem-solving and emotion regulation are translated into distinct decision mechanics, driven by a dual-variable model of Social Pressure x Relationship Value. Choices shift NPC relationships and unlock different story paths.",
-      "I built multi-branch dialogue trees with conditional triggers and state checks, then tuned narrative pacing, decision feedback and engagement through playtesting. My core contribution: turning psychology research into narrative mechanics and interaction systems people can actually play."
-    ],
-    extra: { label: "Play", href: "https://nerdlab.itch.io/answer-campus", text: "Answer Campus on itch.io" },
-    gallery: ["answer-campus-2.jpg", "answer-campus-1.jpg", "answer-campus-3.jpg"]
-  },
-  {
+  },  {
     id: "P04",
     title: "Anytime Anywhere — The Clock",
     tag: "Interactive Installation · NYU ITP Hypercinema",
     img: "the-clock-cover.jpg",
     blurb: "Turn a physical clock hand and step into another city: an installation about time zones, distance and homesickness.",
     href: "https://app.notion.com/p/Final-Anytime-Anywhere-The-Clock-43895f6db732803f948fe0fe0553d1db",
-    lede: "An interactive installation exploring time zones, geographical distance and homesickness, by Arin, Afsah and Alex, three international students living in New York.",
+    lede: "Turn a physical clock hand and step, as a glowing silhouette, into another city.",
     body: [
       "A physical clock is divided into four regions: New York, Lahore, Zhuhai and Amsterdam, cities that hold personal significance for the three of us. Turning the clock hand activates that city's video footage and ambient sound.",
       "A camera captures the participant in real time and MediaPipe segmentation transforms their body into a glowing white silhouette composited into the distant scene. You move, explore, and exist somewhere else without leaving the room.",
@@ -60,15 +56,42 @@ const PROJECTS = [
     ],
     extra: { label: "Watch", href: "https://vimeo.com/1258117230", text: "Project video on Vimeo" },
     gallery: ["the-clock-cover.jpg", "vimeo:1258117230", "the-clock-1.jpg"]
-  },
-  {
+  },  {
     id: "P05",
+    title: "Offside Dream",
+    tag: "Game Projects",
+    img: "33133eec.jpg",
+    blurb: "An AI-driven narrative game that analyzes player input to shape relational decision-making in the context of women's football and structural inequality.",
+    href: "projects/offside-dream.html",
+    lede: "An AI-driven women's football narrative game where your choices shape teammates, matches and story.",
+    body: [
+      "Offside Dream places the player inside a women's football story where conversation, loyalty, and match decisions change how teammates relate to one another.",
+      "The work uses AI-driven narrative response to examine structural inequality on and off the pitch, and how player choices can open or close relational paths."
+    ],
+    gallery: ["33133eec.jpg", "ef8e20d8.jpg", "4951d063.jpg", "6cda9007.jpg", "5d464cf6.jpg", "86d91489.jpg", "1bfd6acd.jpg", "44943da6.jpg", "3eafa2e4.jpg", "f2559bee.jpg", "19faa287.jpg", "7a7a4d8d.jpg"]
+  },  {
+    id: "P06",
+    title: "Answer Campus",
+    tag: "Narrative Game · NERDLab, University of Miami",
+    img: "answer-campus-2.jpg",
+    blurb: "It's your first year of college. Can you make friends while navigating difficult conversations?",
+    href: "https://nerdlab.itch.io/answer-campus",
+    lede: "A branching narrative game about identity, belonging and the difficult conversations of first-year college life.",
+    body: [
+      "Players step into their first year of college and choose how to respond in uncomfortable conversations, from hallway encounters to classroom icebreakers, around stereotypes, microaggressions and social pressure.",
+      "My research on student mental health and coping strategies became the game's core system: avoidance, problem-solving and emotion regulation are translated into distinct decision mechanics, driven by a dual-variable model of Social Pressure x Relationship Value. Choices shift NPC relationships and unlock different story paths.",
+      "I built multi-branch dialogue trees with conditional triggers and state checks, then tuned narrative pacing, decision feedback and engagement through playtesting. My core contribution: turning psychology research into narrative mechanics and interaction systems people can actually play."
+    ],
+    extra: { label: "Play", href: "https://nerdlab.itch.io/answer-campus", text: "Answer Campus on itch.io" },
+    gallery: ["answer-campus-2.jpg", "answer-campus-1.jpg", "answer-campus-3.jpg"]
+  },  {
+    id: "P07",
     title: "Digital Ukulele",
     tag: "Physical Computing · NYU ITP",
     img: "ukulele-cover.jpg",
     blurb: "A playable electronic ukulele: four physical buttons as strings, a sliding potentiometer for pitch.",
     href: "https://vimeo.com/1258117895",
-    lede: "From interaction concept to a working hardware-software prototype, I translated the way a ukulele is played into a digital, tangible instrument.",
+    lede: "A playable electronic ukulele with button strings and a sliding pitch control, built with Arduino and p5.js.",
     body: [
       "Interaction design: four physical buttons simulate the strings while a sliding potentiometer controls pitch, supporting multi-note playing that keeps the gesture of strumming and fretting.",
       "Hardware and software: an Arduino circuit reads button and potentiometer input, linked by serial communication to a p5.js sound system I programmed for real-time audio interaction.",
@@ -76,15 +99,14 @@ const PROJECTS = [
     ],
     extra: { label: "Watch", href: "https://vimeo.com/1258117895", text: "Demo video on Vimeo" },
     gallery: ["ukulele-cover.jpg", "vimeo:1258117895", "ukulele-1.jpg", "ukulele-2.jpg", "ukulele-3.jpg"]
-  },
-  {
-    id: "P06",
+  },  {
+    id: "P08",
     title: "Waste !t",
     tag: "Product · NYU UXC Designathon 2026",
     img: "waste!t_cover.png",
     blurb: "Your time is yours. Waste it however you like. An anti-productivity web prototype for the fragments of time spent waiting online.",
     href: "https://waste-your-way.base44.app/",
-    lede: "An interactive web prototype themed on anti-productivity, turning the fragmented time of waiting online into light, playful interaction. Sole recipient of the Best Use of Base44 Award at the NYU UXC Designathon, November 2026.",
+    lede: "An anti-productivity web prototype that turns waiting time into playful interaction.",
     body: [
       "Ideation: our team brainstormed 30 to 40 concepts, using mind maps to filter and settle the product direction: instead of optimizing every minute, celebrate wasting it well.",
       "UX design: I designed floating interactive components, playful activities and personalization settings, including trigger frequency and how weird each activity gets. Pick a way to waste it, browse the pointless, answer, draw, skip.",
@@ -92,15 +114,14 @@ const PROJECTS = [
     ],
     extra: { label: "Try it", href: "https://waste-your-way.base44.app/", text: "waste-your-way.base44.app" },
     gallery: ["waste!t_cover.png"]
-  },
-  {
-    id: "P07",
+  },  {
+    id: "P09",
     title: "Winter Show 2026 Official Poster",
     tag: "Visual Design · NYU ITP/IMA",
     img: "wintershow_posters_collection.png",
     blurb: "Three pigeons with fries, peering through the window at the show. Selected as the official poster for the 2026 NYU ITP/IMA Winter Show.",
     href: "https://app.notion.com/p/Winter-Show-2026-Poster-43a95f6db73280809c8df79ce1421959",
-    lede: "Official poster design for the 2026 NYU ITP/IMA Winter Show, from concept and visual design to a full cross-platform campaign system.",
+    lede: "The official poster for NYU ITP/IMA Winter Show 2026: pigeons peering in at the show.",
     body: [
       "Concept: pigeons are always peering through the classroom windows at 370 Jay Street. Do they want to come to class? They definitely want to see the Winter Show. I cast three curious pigeons, fries in hand, as the audience outside the exhibition window.",
       "Graphic design in Figma, Illustrator and Photoshop: photo cutouts, black-and-white collage, halftone and grain textures, bold yellow typography, evolving from saturated cartoon illustration to vintage cut-paper and Risograph print language.",
@@ -108,7 +129,10 @@ const PROJECTS = [
     ],
     extra: { label: "Process", href: "https://app.notion.com/p/Winter-Show-2026-Poster-43a95f6db73280809c8df79ce1421959", text: "Design process on Notion" },
     gallery: ["wintershow_posters_collection.png"]
-  },
+  }
+];
+
+/* Temporarily hidden
   {
     id: "P08",
     title: "Drunk Date Simulator",
@@ -122,36 +146,7 @@ const PROJECTS = [
       "The low-poly world asks the player to keep a conversation going while the body itself becomes unreliable."
     ],
     gallery: ["18888cac.jpg", "f831943b.jpg", "2e6eb479.jpg", "1062fda0.jpg", "265bdd65.jpg"]
-  },
-  {
-    id: "P09",
-    title: "Mind Journey",
-    tag: "Digital Life Lab",
-    img: "5f73e4cf.jpg",
-    blurb: "A multimodal LLM-powered reflective journaling tool generating personalized prompts from photos and notes.",
-    href: "projects/mind-journey.html",
-    lede: "A multimodal LLM-powered reflective journaling tool generating personalized prompts from photos and notes.",
-    body: [
-      "Mind Journey helps young adults reflect by combining photographs, written notes, and multimodal language models.",
-      "The prototype generates personalized prompts from what a person has already captured, treating the journal as a conversation with one's own archive."
-    ],
-    gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
-  },
-  {
-    id: "P10",
-    title: "Warm Stone",
-    tag: "Digital Life Lab",
-    img: "a00f3f01.jpg",
-    blurb: "Research-through-design: how personalized ceramic objects support everyday stress relief through tactile interaction. Accepted to ACM C&C 2026.",
-    href: "projects/warm-stone.html",
-    lede: "Research-through-design: how personalized ceramic objects support everyday stress relief through tactile interaction. Accepted to ACM C&C 2026.",
-    body: [
-      "Warm Stone explores personalized ceramics as everyday companions for stress relief.",
-      "Through participatory design, the project studies how touch, material, and making can support emotion regulation in ordinary moments."
-    ],
-    gallery: ["a00f3f01.jpg", "24d76c3a.jpg", "5d11ddc9.jpg", "fb7d48a7.jpg", "07102c1c.jpg", "c89d1616.jpg", "7dee870e.jpg"]
-  }
-];
+  },*/
 
 const RESEARCH = [
   {
