@@ -461,7 +461,7 @@ function drawCard() {
   scene.removeAttribute("role");
   scene.removeAttribute("tabindex");
   scene.setAttribute("aria-label", "Alex Zhou player card");
-  window.setTimeout(openDossier, reduceMotion ? 0 : 1700);
+  window.setTimeout(openDossier, reduceMotion ? 0 : 2200);
 }
 
 function openDossier() {
