@@ -79,6 +79,22 @@ const PROJECTS = [
   },
   {
     id: "P06",
+    title: "Waste !t",
+    tag: "Product · NYU UXC Designathon 2026",
+    img: "waste!t_cover.png",
+    blurb: "Your time is yours. Waste it however you like. An anti-productivity web prototype for the fragments of time spent waiting online.",
+    href: "https://waste-your-way.base44.app/",
+    lede: "An interactive web prototype themed on anti-productivity, turning the fragmented time of waiting online into light, playful interaction. Sole recipient of the Best Use of Base44 Award at the NYU UXC Designathon, November 2026.",
+    body: [
+      "Ideation: our team brainstormed 30 to 40 concepts, using mind maps to filter and settle the product direction: instead of optimizing every minute, celebrate wasting it well.",
+      "UX design: I designed floating interactive components, playful activities and personalization settings, including trigger frequency and how weird each activity gets. Pick a way to waste it, browse the pointless, answer, draw, skip.",
+      "AI-assisted prototyping and UI: built and iterated in Base44 with AI-assisted coding, refining features and interaction logic, alongside visual design, interface polish and accessibility."
+    ],
+    extra: { label: "Try it", href: "https://waste-your-way.base44.app/", text: "waste-your-way.base44.app" },
+    gallery: ["waste!t_cover.png"]
+  },
+  {
+    id: "P07",
     title: "Drunk Date Simulator",
     tag: "Game Projects",
     img: "18888cac.jpg",
@@ -92,7 +108,7 @@ const PROJECTS = [
     gallery: ["18888cac.jpg", "f831943b.jpg", "2e6eb479.jpg", "1062fda0.jpg", "265bdd65.jpg"]
   },
   {
-    id: "P07",
+    id: "P08",
     title: "Mind Journey",
     tag: "Digital Life Lab",
     img: "5f73e4cf.jpg",
@@ -106,7 +122,7 @@ const PROJECTS = [
     gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
   },
   {
-    id: "P08",
+    id: "P09",
     title: "Warm Stone",
     tag: "Digital Life Lab",
     img: "a00f3f01.jpg",
