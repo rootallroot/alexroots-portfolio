@@ -31,6 +31,22 @@ const PROJECTS = [
   },
   {
     id: "P03",
+    title: "Answer Campus",
+    tag: "Narrative Game · NERDLab, University of Miami",
+    img: "answer-campus-2.jpg",
+    blurb: "It's your first year of college. Can you make friends while navigating difficult conversations?",
+    href: "https://nerdlab.itch.io/answer-campus",
+    lede: "A branching narrative game about identity, belonging and college life. As Narrative & System Designer for Chapter 2, I turned psychology research on social pressure and coping into playable decision mechanics.",
+    body: [
+      "Players step into their first year of college and choose how to respond in uncomfortable conversations, from hallway encounters to classroom icebreakers, around stereotypes, microaggressions and social pressure.",
+      "My research on student mental health and coping strategies became the game's core system: avoidance, problem-solving and emotion regulation are translated into distinct decision mechanics, driven by a dual-variable model of Social Pressure x Relationship Value. Choices shift NPC relationships and unlock different story paths.",
+      "I built multi-branch dialogue trees with conditional triggers and state checks, then tuned narrative pacing, decision feedback and engagement through playtesting. My core contribution: turning psychology research into narrative mechanics and interaction systems people can actually play."
+    ],
+    extra: { label: "Play", href: "https://nerdlab.itch.io/answer-campus", text: "Answer Campus on itch.io" },
+    gallery: ["answer-campus-2.jpg", "answer-campus-1.jpg", "answer-campus-3.jpg"]
+  },
+  {
+    id: "P04",
     title: "Drunk Date Simulator",
     tag: "Game Projects",
     img: "18888cac.jpg",
@@ -44,7 +60,7 @@ const PROJECTS = [
     gallery: ["18888cac.jpg", "f831943b.jpg", "2e6eb479.jpg", "1062fda0.jpg", "265bdd65.jpg"]
   },
   {
-    id: "P04",
+    id: "P05",
     title: "Mind Journey",
     tag: "Digital Life Lab",
     img: "5f73e4cf.jpg",
@@ -58,7 +74,7 @@ const PROJECTS = [
     gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
   },
   {
-    id: "P05",
+    id: "P06",
     title: "Warm Stone",
     tag: "Digital Life Lab",
     img: "a00f3f01.jpg",
