@@ -8,7 +8,7 @@
   --tab:#d8ccb0;
   --line:rgba(92,78,54,.13);
   --cream:#f3ead6;
-  --hand:'Caveat', cursive;
+  --hand:'Archivo Black', Impact, sans-serif;
   --stamp:'Special Elite', monospace;
   --serif:Calibri, 'Segoe UI', Arial, sans-serif;
   --mono:'IBM Plex Mono', ui-monospace, monospace;
@@ -269,8 +269,10 @@ body.open .right{display:flex}
 }
 h2.section-title{
   font-family:var(--hand);
-  font-weight:700;
-  font-size:34px;
+  font-weight:400;
+  font-size:26px;
+  text-transform:uppercase;
+  letter-spacing:.02em;
   line-height:1;
   margin:4px 0 14px;
 }
