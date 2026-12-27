@@ -47,6 +47,22 @@ const PROJECTS = [
   },
   {
     id: "P04",
+    title: "Anytime Anywhere — The Clock",
+    tag: "Interactive Installation · NYU ITP Hypercinema",
+    img: "the-clock-cover.jpg",
+    blurb: "Turn a physical clock hand and step into another city: an installation about time zones, distance and homesickness.",
+    href: "https://app.notion.com/p/Final-Anytime-Anywhere-The-Clock-43895f6db732803f948fe0fe0553d1db",
+    lede: "An interactive installation exploring time zones, geographical distance and homesickness, by Arin, Afsah and Alex, three international students living in New York.",
+    body: [
+      "A physical clock is divided into four regions: New York, Lahore, Zhuhai and Amsterdam, cities that hold personal significance for the three of us. Turning the clock hand activates that city's video footage and ambient sound.",
+      "A camera captures the participant in real time and MediaPipe segmentation transforms their body into a glowing white silhouette composited into the distant scene. You move, explore, and exist somewhere else without leaving the room.",
+      "The clock hand connects to a rotary potentiometer read by Arduino, sending serial data to TouchDesigner to switch audiovisual scenes. A clock usually measures time; here it navigates distance. What if turning the hand of a clock could take us somewhere else?"
+    ],
+    extra: { label: "Watch", href: "https://vimeo.com/1258117230", text: "Project video on Vimeo" },
+    gallery: ["the-clock-cover.jpg", "vimeo:1258117230", "the-clock-1.jpg"]
+  },
+  {
+    id: "P05",
     title: "Drunk Date Simulator",
     tag: "Game Projects",
     img: "18888cac.jpg",
@@ -60,7 +76,7 @@ const PROJECTS = [
     gallery: ["18888cac.jpg", "f831943b.jpg", "2e6eb479.jpg", "1062fda0.jpg", "265bdd65.jpg"]
   },
   {
-    id: "P05",
+    id: "P06",
     title: "Mind Journey",
     tag: "Digital Life Lab",
     img: "5f73e4cf.jpg",
@@ -74,7 +90,7 @@ const PROJECTS = [
     gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
   },
   {
-    id: "P06",
+    id: "P07",
     title: "Warm Stone",
     tag: "Digital Life Lab",
     img: "a00f3f01.jpg",
@@ -209,6 +225,10 @@ function pageNumbers() {
 }
 
 function printPhoto(src, alt) {
+  if (src.startsWith("vimeo:")) {
+    const id = src.slice(6);
+    return `<figure class="print"><span class="tape"></span><div style="position:relative;padding-top:56.25%"><iframe src="https://player.vimeo.com/video/${id}" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${alt}"></iframe></div></figure>`;
+  }
   return `<figure class="print"><span class="tape"></span><img src="${src}" alt="${alt}"></figure>`;
 }
 
