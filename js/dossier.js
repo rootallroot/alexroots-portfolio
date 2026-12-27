@@ -1,29 +1,31 @@
 const PROJECTS = [
   {
     id: "P01",
-    title: "Warm Stone",
-    tag: "Digital Life Lab",
+    title: "WarmStone — Craft Your Calm with Personalized Ceramics",
+    tag: "HCI Researcher & Participatory Designer · Digital Life Lab",
     img: "a00f3f01.jpg",
-    blurb: "Research-through-design: how personalized ceramic objects support everyday stress relief through tactile interaction. Accepted to ACM C&C 2026.",
+    blurb: "Personalized ceramics, co-designed with participants, that support everyday emotion regulation through touch.",
     href: "projects/warm-stone.html",
     lede: "Personalized ceramics, co-designed with participants, that support everyday emotion regulation through touch.",
     body: [
-      "Warm Stone explores personalized ceramics as everyday companions for stress relief.",
-      "Through participatory design, the project studies how touch, material, and making can support emotion regulation in ordinary moments."
+      "How can personalized ceramic objects help people relieve everyday stress through tactile interaction? As HCI Researcher and Participatory Designer at the Digital Life Lab, I recruited participants and ran 6 ceramic co-creation workshops.",
+      "I designed interview guides and conducted 30+ user interviews and tests, then coded and thematically analyzed the data in ATLAS.ti to surface user needs and design implications.",
+      "On the product side, I built a taxonomy of ceramic shapes, textures and tactile interactions and contributed to prototype iterations. I wrote up findings and revised the paper as second author, accepted to ACM Creativity & Cognition 2026."
     ],
     gallery: ["a00f3f01.jpg", "24d76c3a.jpg", "5d11ddc9.jpg", "fb7d48a7.jpg", "07102c1c.jpg", "c89d1616.jpg", "7dee870e.jpg"]
   },
   {
     id: "P02",
-    title: "Mind Journey",
-    tag: "Digital Life Lab",
+    title: "MindJourney — AI-powered Reflective Journaling",
+    tag: "HCI Researcher & UX Researcher · Digital Life Lab",
     img: "5f73e4cf.jpg",
-    blurb: "A multimodal LLM-powered reflective journaling tool generating personalized prompts from photos and notes.",
+    blurb: "An AI journaling tool that turns photos and notes into personalized prompts for reflection.",
     href: "projects/mind-journey.html",
     lede: "An AI journaling tool that turns photos and notes into personalized prompts for reflection.",
     body: [
-      "Mind Journey helps young adults reflect by combining photographs, written notes, and multimodal language models.",
-      "The prototype generates personalized prompts from what a person has already captured, treating the journal as a conversation with one's own archive."
+      "MindJourney uses multimodal large language models to generate personalized reflective journaling prompts from the photos and text users upload. As HCI Researcher and UX Researcher, I tested the system's functionality, usability and interaction flow.",
+      "I ran a 4-day within-subjects study with 42 participants, collecting and organizing 504 reflection records, and designed and conducted user interviews.",
+      "Through open coding, thematic analysis and user behavior research, I turned findings into concrete improvements to the product's interaction flow and experience. I co-wrote the Methods, Qualitative Results and Discussion as third author; the paper is under review at IMWUT."
     ],
     gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
   },  {
