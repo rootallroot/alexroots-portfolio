@@ -55,7 +55,7 @@ const PROJECTS = [
       "The clock hand connects to a rotary potentiometer read by Arduino, sending serial data to TouchDesigner to switch audiovisual scenes. A clock usually measures time; here it navigates distance. What if turning the hand of a clock could take us somewhere else?"
     ],
     extra: { label: "Watch", href: "https://vimeo.com/1258117230", text: "Project video on Vimeo" },
-    gallery: ["the-clock-cover.jpg", "vimeo:1258117230", "the-clock-1.jpg"]
+    gallery: ["the-clock-cover.jpg", "vimeo:1258117230", "the-clock-1.jpeg"]
   },  {
     id: "P05",
     title: "Offside Dream",
@@ -88,7 +88,7 @@ const PROJECTS = [
     id: "P07",
     title: "Digital Ukulele",
     tag: "Physical Computing · NYU ITP",
-    img: "ukulele-cover.jpg",
+    img: "ukulele-cover.jpeg",
     blurb: "A playable electronic ukulele: four physical buttons as strings, a sliding potentiometer for pitch.",
     href: "https://vimeo.com/1258117895",
     lede: "A playable electronic ukulele with button strings and a sliding pitch control, built with Arduino and p5.js.",
@@ -98,7 +98,7 @@ const PROJECTS = [
       "Physical fabrication: a cardboard body houses the electronics and forms the playing interface. My core contribution was the complete loop, from interaction design and circuit building to software and a finished functional prototype."
     ],
     extra: { label: "Watch", href: "https://vimeo.com/1258117895", text: "Demo video on Vimeo" },
-    gallery: ["ukulele-cover.jpg", "vimeo:1258117895", "ukulele-1.jpg", "ukulele-2.jpg", "ukulele-3.jpg"]
+    gallery: ["ukulele-cover.jpeg", "vimeo:1258117895", "ukulele-1.jpeg", "ukulele-2.jpeg", "ukulele-3.jpeg"]
   },  {
     id: "P08",
     title: "Waste !t",
