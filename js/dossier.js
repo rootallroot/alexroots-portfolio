@@ -461,7 +461,8 @@ function drawCard() {
   scene.removeAttribute("role");
   scene.removeAttribute("tabindex");
   scene.setAttribute("aria-label", "Alex Zhou player card");
-  window.setTimeout(openDossier, reduceMotion ? 0 : 980);
+  document.querySelector(".draw-hint small").textContent = "click a menu on the card";
+  document.body.classList.add("ready");
 }
 
 function openDossier() {
@@ -490,25 +491,13 @@ function resetDraw() {
 }
 
 function turn(direction, after) {
-  if (state.turning) return;
-  const go = () => {
-    if (after) after();
-    paint();
-  };
-  if (reduceMotion || !state.open) {
-    go();
-    return;
-  }
-  state.turning = true;
-  els.leaf.classList.remove("forward", "backturn", "flip", "on");
-  void els.leaf.offsetWidth;
-  els.leaf.classList.add("on", direction === "back" ? "backturn" : "forward");
-  requestAnimationFrame(() => els.leaf.classList.add("flip"));
-  window.setTimeout(go, 190);
-  window.setTimeout(() => {
-    els.leaf.classList.remove("on", "flip", "forward", "backturn");
-    state.turning = false;
-  }, 450);
+  if (after) after();
+  paint();
+  document.querySelectorAll(".page-inner").forEach((el) => {
+    el.classList.remove("page-in");
+    void el.offsetWidth;
+    el.classList.add("page-in");
+  });
 }
 
 function goNext() {
@@ -570,9 +559,12 @@ function spreadCountFor(section) {
 }
 
 function chooseSection(section) {
-  if (!state.drawn) drawCard();
+  if (!state.drawn) { drawCard(); return; }
   if (!state.open) {
     openDossier();
+    setSection(section);
+    paint();
+    return;
   }
   if (state.section === section && state.view === "list" && state.spread === 0) {
     paint();

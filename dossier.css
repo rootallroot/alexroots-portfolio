@@ -462,3 +462,10 @@ body:after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opac
 .entry .print{transition:transform .25s ease,box-shadow .25s ease}
 .entry:hover .print{transform:rotate(0deg) translateY(-4px) scale(1.03);box-shadow:0 14px 24px rgba(40,30,18,.28)}
 .entry:hover h3{text-decoration:underline;text-underline-offset:3px}
+
+body.ready .hit{pointer-events:auto;cursor:pointer}
+.hit{border-radius:6px;transition:background .2s ease,box-shadow .2s ease}
+.hit:hover{background:rgba(255,248,225,.28);box-shadow:inset 0 0 0 2px rgba(90,76,56,.55),0 4px 14px rgba(0,0,0,.18)}
+.page-in{animation:pageIn .38s cubic-bezier(.25,.7,.3,1)}
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+body.ready:not(.open) .draw-hint{opacity:1}
