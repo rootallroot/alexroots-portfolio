@@ -63,6 +63,22 @@ const PROJECTS = [
   },
   {
     id: "P05",
+    title: "Digital Ukulele",
+    tag: "Physical Computing · NYU ITP",
+    img: "ukulele-cover.jpg",
+    blurb: "A playable electronic ukulele: four physical buttons as strings, a sliding potentiometer for pitch.",
+    href: "https://vimeo.com/1258117895",
+    lede: "From interaction concept to a working hardware-software prototype, I translated the way a ukulele is played into a digital, tangible instrument.",
+    body: [
+      "Interaction design: four physical buttons simulate the strings while a sliding potentiometer controls pitch, supporting multi-note playing that keeps the gesture of strumming and fretting.",
+      "Hardware and software: an Arduino circuit reads button and potentiometer input, linked by serial communication to a p5.js sound system I programmed for real-time audio interaction.",
+      "Physical fabrication: a cardboard body houses the electronics and forms the playing interface. My core contribution was the complete loop, from interaction design and circuit building to software and a finished functional prototype."
+    ],
+    extra: { label: "Watch", href: "https://vimeo.com/1258117895", text: "Demo video on Vimeo" },
+    gallery: ["ukulele-cover.jpg", "vimeo:1258117895", "ukulele-1.jpg", "ukulele-2.jpg", "ukulele-3.jpg"]
+  },
+  {
+    id: "P06",
     title: "Drunk Date Simulator",
     tag: "Game Projects",
     img: "18888cac.jpg",
@@ -76,7 +92,7 @@ const PROJECTS = [
     gallery: ["18888cac.jpg", "f831943b.jpg", "2e6eb479.jpg", "1062fda0.jpg", "265bdd65.jpg"]
   },
   {
-    id: "P06",
+    id: "P07",
     title: "Mind Journey",
     tag: "Digital Life Lab",
     img: "5f73e4cf.jpg",
@@ -90,7 +106,7 @@ const PROJECTS = [
     gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
   },
   {
-    id: "P07",
+    id: "P08",
     title: "Warm Stone",
     tag: "Digital Life Lab",
     img: "a00f3f01.jpg",
