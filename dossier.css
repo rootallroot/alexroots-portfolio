@@ -329,7 +329,7 @@ h2.section-title{
 .photo-row .print img{height:110px}
 
 .case-photo .print{transform:rotate(-1deg);padding-bottom:18px}
-.case-photo .print img{height:210px}
+.case-photo .print img{height:260px}
 .case-title{
   font-family:var(--stamp);
   font-size:22px;
@@ -338,7 +338,7 @@ h2.section-title{
 .gallery-strip{
   display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;
 }
-.gallery-strip .print img{height:88px}
+.gallery-strip .print img{height:175px}
 
 .contact-mail{
   display:inline-block;margin-top:12px;
@@ -440,3 +440,6 @@ h2.section-title{
     transition:none !important;
   }
 }
+
+.back-btn{font-family:var(--mono);font-size:13px;letter-spacing:.08em;background:transparent;border:1.5px solid #5a4c38;color:inherit;padding:6px 14px;margin-bottom:14px;cursor:pointer}
+.back-btn:hover{background:#5a4c38;color:#f7f1e4}

@@ -362,7 +362,8 @@ function renderDetail(spread) {
   const item = findItem(state.itemId);
   if (spread === 0) {
     return {
-      left: `<p class="kicker">${item.id} · ${item.tag}</p>
+      left: `<button class="back-btn" data-back type="button">← Back to ${state.section === "research" ? "Research" : "Projects"}</button>
+        <p class="kicker">${item.id} · ${item.tag}</p>
         <div class="case-photo">${printPhoto(item.img, item.title)}</div>
         <h2 class="case-title">${item.title}</h2>
         <p class="meta">${item.lede}</p>`,
@@ -371,7 +372,7 @@ function renderDetail(spread) {
         <div class="rule"></div>
         ${item.body.map((p) => `<p class="body-copy">${p}</p>`).join("")}
         ${item.extra ? `<p class="body-copy"><a class="archival-link" href="${item.extra.href}">${item.extra.text}</a></p>` : ""}
-        <a class="archival-link" href="${item.href}">Open original project page →</a>`
+`
     };
   }
   const start = 1 + (spread - 1) * 4;
@@ -379,7 +380,8 @@ function renderDetail(spread) {
   const leftShots = shots.slice(0, 2);
   const rightShots = shots.slice(2, 4);
   return {
-    left: `<p class="kicker">${item.title} · Gallery</p>
+    left: `<button class="back-btn" data-back type="button">← Back to ${state.section === "research" ? "Research" : "Projects"}</button>
+      <p class="kicker">${item.title} · Gallery</p>
       <h2 class="section-title">Prints</h2>
       <div class="rule"></div>
       <div class="gallery-strip">${leftShots.map((src) => printPhoto(src, item.title)).join("")}</div>`,
@@ -387,7 +389,7 @@ function renderDetail(spread) {
       <h2 class="section-title">Continued</h2>
       <div class="rule"></div>
       <div class="gallery-strip">${rightShots.map((src) => printPhoto(src, item.title)).join("") || `<p class="body-copy">End of file.</p>`}</div>
-      <a class="archival-link" href="${item.href}">Open original project page →</a>`
+`
   };
 }
 
@@ -423,6 +425,9 @@ function paint() {
 function bindEntries() {
   document.querySelectorAll("[data-open]").forEach((btn) => {
     btn.addEventListener("click", () => openDetail(btn.dataset.open));
+  });
+  document.querySelectorAll("[data-back]").forEach((btn) => {
+    btn.addEventListener("click", () => turn("back", () => setSection(state.section, 0)));
   });
 }
 
