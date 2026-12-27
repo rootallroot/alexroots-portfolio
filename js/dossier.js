@@ -42,7 +42,8 @@ const PROJECTS = [
       "A stone housing an Arduino Nano 33 IoT (IMU + Bluetooth) senses throw force, tilt and spin. A p5.js river and tree visualization responds in real time, linking the gesture of skipping stones to the slow time of tree rings."
     ],
     extra: { label: "Process blog", href: "https://app.notion.com/p/pcomp-Shape-of-Healing-42b95f6db73280e1990eed418021b881", text: "Shape of Healing — build log" },
-    gallery: ["skippin-main.jpg", "vimeo:1258119510", "skippin-setup.jpg", "skippin-visual.jpg"]
+    extra: { text: "Watch the SKIPPIN' video on Vimeo →", href: "https://vimeo.com/1258119510" },
+    gallery: ["skippin-main.jpg", "skippin-setup.jpg", "skippin-visual.jpg"]
   },  {
     id: "P04",
     title: "The Clock",
@@ -57,7 +58,8 @@ const PROJECTS = [
       "The clock hand connects to a rotary potentiometer read by Arduino, sending serial data to TouchDesigner to switch audiovisual scenes. A clock usually measures time; here it navigates distance. What if turning the hand of a clock could take us somewhere else?"
     ],
     extra: { label: "Watch", href: "https://vimeo.com/1258117230", text: "Project video on Vimeo" },
-    gallery: ["the-clock-cover.jpg", "vimeo:1258117230", "the-clock-1.jpeg"]
+    extra: { text: "Watch The Clock video on Vimeo →", href: "https://vimeo.com/1258117230" },
+    gallery: ["the-clock-cover.jpg", "the-clock-1.jpeg"]
   },  {
     id: "P05",
     title: "Offside Dream",
@@ -100,7 +102,8 @@ const PROJECTS = [
       "Physical fabrication: a cardboard body houses the electronics and forms the playing interface. My core contribution was the complete loop, from interaction design and circuit building to software and a finished functional prototype."
     ],
     extra: { label: "Watch", href: "https://vimeo.com/1258117895", text: "Demo video on Vimeo" },
-    gallery: ["ukulele-cover.jpeg", "vimeo:1258117895", "ukulele-1.jpeg", "ukulele-2.jpeg", "ukulele-3.jpeg"]
+    extra: { text: "Watch the Digital Ukulele video on Vimeo →", href: "https://vimeo.com/1258117895" },
+    gallery: ["ukulele-cover.jpeg", "ukulele-1.jpeg", "ukulele-2.jpeg", "ukulele-3.jpeg"]
   },  {
     id: "P08",
     title: "Waste !t",
