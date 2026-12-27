@@ -1,11 +1,78 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Home — Alex Zhou</title><link rel="stylesheet" href="style.css"></head><body>
-<header><a href="index.html"><strong>Alex Zhou</strong></a><nav><a href="index.html">Home</a><a href="index.html#work">Portfolio</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
-<main><h1>Hi! I'm Alex.</h1><p class="lede">I'm mainly focused on Human–Computer Interaction, especially game interaction. With a background in Entertainment Communication Science and a growing curiosity for AI and sensor-based input, I enjoy creating experiments that respond to how people move and express themselves.</p>
-<p class="lede">This portfolio is a snapshot of those explorations: small prototypes, game ideas, and interactive moments that try to make digital systems feel a little more human.</p>
-<p><a class="btn" href="#work">Portfolio</a><a class="btn" href="contact.html">Contact</a></p>
-<h2 id="work" style="margin-top:56px">Projects &amp; Research</h2><p>Latest: SKIPPIN' (NYU ITP Winter Show 2026); game projects; research assistant work at the Digital Life Lab; research projects at University of Amsterdam.</p>
-<div class="grid"><a class="card" href="projects/skippin.html"><img src="skippin-main.jpg" alt="SKIPPIN'"><div><span class="tag">NYU ITP · Winter Show 2026</span><h3>SKIPPIN'</h3><p>An embodied stone-skipping game: throw a real stone, and each ripple adds a tree ring that slowly wraps a written worry. With Amanda Wang.</p></div></a><a class="card" href="projects/offside-dream.html"><img src="33133eec.jpg" alt="Offside Dream"><div><span class="tag">Game Projects</span><h3>Offside Dream</h3><p>An AI-driven narrative game that analyzes player input to shape relational decision-making in the context of women's football and structural inequality.</p></div></a><a class="card" href="projects/drunk-date-simulator.html"><img src="18888cac.jpg" alt="Drunk Date Simulator"><div><span class="tag">Game Projects</span><h3>Drunk Date Simulator</h3><p>A chaotic low-poly dating game where staying charming is just as hard as staying balanced.</p></div></a><a class="card" href="projects/mind-journey.html"><img src="5f73e4cf.jpg" alt="Mind Journey"><div><span class="tag">Digital Life Lab</span><h3>Mind Journey</h3><p>A multimodal LLM-powered reflective journaling tool generating personalized prompts from photos and notes.</p></div></a><a class="card" href="projects/warm-stone.html"><img src="a00f3f01.jpg" alt="Warm Stone"><div><span class="tag">Digital Life Lab</span><h3>Warm Stone</h3><p>Research-through-design: how personalized ceramic objects support everyday stress relief through tactile interaction. Accepted to ACM C&C 2026.</p></div></a><a class="card" href="projects/ai-npc-in-game.html"><img src="0efd0fc1.jpg" alt="AI-NPC In Game"><div><span class="tag">University of Amsterdam</span><h3>AI-NPC In Game</h3><p>Graduation project (N=84): how AI-generated NPC dialogue shapes player experience in narrative games.</p></div></a><a class="card" href="projects/videogame-anger-control.html"><img src="82eae92f.jpg" alt="Video Game & Anger Control"><div><span class="tag">University of Amsterdam</span><h3>Video Game & Anger Control</h3><p>A quantitative study (N=126) on why game difficulty alone cannot explain players' anger.</p></div></a><a class="card" href="projects/thai-elephant-protection.html"><img src="d9873eb7.jpg" alt="Empathy & Thai Elephant Protection"><div><span class="tag">University of Amsterdam</span><h3>Empathy & Thai Elephant Protection</h3><p>A controlled 2×2 experiment (N=159) on narrative perspective, media format, empathy and conservation intention.</p></div></a><a class="card" href="projects/gender-sports-marketing.html"><img src="a96941a5.jpg" alt="Gender & Sports Marketing"><div><span class="tag">University of Amsterdam</span><h3>Gender & Sports Marketing</h3><p>An Instagram-based experiment (N=100) on how visual cues in sports ads shape female users' motivation.</p></div></a></div>
-<h2 style="margin-top:56px">Publications</h2>
-<p><strong>MindJourney: Personalized Reflective Journaling for Young Adults Through Photos, Notes, and Multimodal LLMs</strong><br>Yu, B., Bruno, S., Zhou, Z., &amp; Ben Allouch, S. — IMWUT, under review</p>
-<p><strong>WarmStone: Craft Your Calm with Personalized Ceramics</strong><br>Yu, B., Zhou, Z., Chen, J., Wang, B., &amp; Ben Allouch, S. — ACM Creativity &amp; Cognition 2026, accepted</p></main><footer>© Alex Zhou · laterdaysamigo1@gmail.com</footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Zhou — Player Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dossier.css">
+</head>
+<body>
+  <div class="stadium" aria-hidden="true"></div>
+
+  <button class="draw-again" id="draw-again" type="button">← Draw Again</button>
+
+  <main class="stage">
+    <section class="left" aria-label="Player card">
+      <p class="draw-hint">DRAW CARD<small>click the card</small></p>
+
+      <div class="card-scene" id="card-scene" tabindex="0" role="button" aria-label="Draw the Alex Zhou player card">
+        <div class="card-3d">
+          <div class="card-face card-back" aria-hidden="true">
+            <div class="mark">AZ</div>
+            <p>Alex Zhou</p>
+            <span>est. 2026 · New York</span>
+          </div>
+          <div class="card-face card-front">
+            <img src="assets/player-card.png" alt="Alex Zhou football player card, age 24, NYU">
+            <button class="hit hit-profile" type="button" data-tab="profile" aria-label="01 Profile"></button>
+            <button class="hit hit-projects" type="button" data-tab="projects" aria-label="02 Projects"></button>
+            <button class="hit hit-research" type="button" data-tab="research" aria-label="03 Research"></button>
+            <button class="hit hit-contact" type="button" data-tab="contact" aria-label="04 Contact"></button>
+          </div>
+        </div>
+      </div>
+
+      <p class="bio">This is a rare card. Alex is an HCI researcher and designer who studied Communication Science at the University of Amsterdam and is currently pursuing a master's degree at NYU ITP.</p>
+    </section>
+
+    <section class="right" aria-label="Scouting dossier">
+      <div class="dossier">
+        <div class="tabs" role="tablist" aria-label="Dossier sections">
+          <button class="tab active" type="button" role="tab" data-tab="profile" aria-selected="true">01 Profile</button>
+          <button class="tab" type="button" role="tab" data-tab="projects" aria-selected="false">02 Projects</button>
+          <button class="tab" type="button" role="tab" data-tab="research" aria-selected="false">03 Research</button>
+          <button class="tab" type="button" role="tab" data-tab="contact" aria-selected="false">04 Contact</button>
+        </div>
+
+        <button class="edge prev" id="prev-page" type="button" aria-label="Previous page">‹</button>
+        <button class="edge next" id="next-page" type="button" aria-label="Next page">›</button>
+
+        <div class="book">
+          <div class="cover" aria-hidden="true"></div>
+          <div class="spread">
+            <article class="page left-page">
+              <div class="page-inner" id="left-page"></div>
+              <div class="page-no" id="left-no">01</div>
+            </article>
+            <div class="spine" aria-hidden="true"></div>
+            <article class="page right-page">
+              <div class="page-inner" id="right-page"></div>
+              <div class="page-no" id="right-no">02</div>
+            </article>
+          </div>
+          <div class="leaf" id="leaf" aria-hidden="true">
+            <div class="face recto"><span class="shade"></span></div>
+            <div class="face verso"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sr-only" id="live" aria-live="polite"></div>
+  <script src="js/dossier.js"></script>
+</body>
+</html>

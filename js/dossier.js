@@ -1,0 +1,527 @@
+const PROJECTS = [
+  {
+    id: "P01",
+    title: "SKIPPIN'",
+    tag: "NYU ITP · Winter Show 2026",
+    img: "skippin-main.jpg",
+    blurb: "An embodied stone-skipping game: throw a real stone, and each ripple adds a tree ring that slowly wraps a written worry. With Amanda Wang.",
+    href: "projects/skippin.html",
+    lede: "An embodied stone-skipping game about worry and healing: write a worry into a tree, then throw a real stone — each bounce ripples across the water and adds a growth ring that slowly wraps the scar.",
+    body: [
+      "Exhibited at NYU ITP Winter Show 2026 (Dec 18–19, 2026). Created with Amanda Wang for Intro to Physical Computing.",
+      "The player names a tree and writes a worry or secret into its trunk, where the words morph into an abstract scar. Holding a real stone controller, they swing and release three throws. Each bounce sends ripples across a projected river and adds a ring to the tree; ring by ring, the scar is gradually enclosed — not erased, but carried. Every player's tree joins a shared forest of pain and healing.",
+      "A stone housing an Arduino Nano 33 IoT (IMU + Bluetooth) senses throw force, tilt and spin. A p5.js river and tree visualization responds in real time, linking the gesture of skipping stones to the slow time of tree rings."
+    ],
+    extra: { label: "Process blog", href: "https://app.notion.com/p/pcomp-Shape-of-Healing-42b95f6db73280e1990eed418021b881", text: "Shape of Healing — build log" },
+    gallery: ["skippin-main.jpg", "skippin-setup.jpg", "skippin-visual.jpg"]
+  },
+  {
+    id: "P02",
+    title: "Offside Dream",
+    tag: "Game Projects",
+    img: "33133eec.jpg",
+    blurb: "An AI-driven narrative game that analyzes player input to shape relational decision-making in the context of women's football and structural inequality.",
+    href: "projects/offside-dream.html",
+    lede: "An AI-driven narrative game that analyzes player input to shape relational decision-making in the context of women's football and structural inequality.",
+    body: [
+      "Offside Dream places the player inside a women's football story where conversation, loyalty, and match decisions change how teammates relate to one another.",
+      "The work uses AI-driven narrative response to examine structural inequality on and off the pitch, and how player choices can open or close relational paths."
+    ],
+    gallery: ["33133eec.jpg", "ef8e20d8.jpg", "4951d063.jpg", "6cda9007.jpg", "5d464cf6.jpg", "86d91489.jpg", "1bfd6acd.jpg", "44943da6.jpg", "3eafa2e4.jpg", "f2559bee.jpg", "19faa287.jpg", "7a7a4d8d.jpg"]
+  },
+  {
+    id: "P03",
+    title: "Drunk Date Simulator",
+    tag: "Game Projects",
+    img: "18888cac.jpg",
+    blurb: "A chaotic low-poly dating game where staying charming is just as hard as staying balanced.",
+    href: "projects/drunk-date-simulator.html",
+    lede: "A chaotic low-poly dating game where staying charming is just as hard as staying balanced.",
+    body: [
+      "Drunk Date Simulator turns a familiar social scene into a physical comedy of balance, timing, and awkward charm.",
+      "The low-poly world asks the player to keep a conversation going while the body itself becomes unreliable."
+    ],
+    gallery: ["18888cac.jpg", "f831943b.jpg", "2e6eb479.jpg", "1062fda0.jpg", "265bdd65.jpg"]
+  },
+  {
+    id: "P04",
+    title: "Mind Journey",
+    tag: "Digital Life Lab",
+    img: "5f73e4cf.jpg",
+    blurb: "A multimodal LLM-powered reflective journaling tool generating personalized prompts from photos and notes.",
+    href: "projects/mind-journey.html",
+    lede: "A multimodal LLM-powered reflective journaling tool generating personalized prompts from photos and notes.",
+    body: [
+      "Mind Journey helps young adults reflect by combining photographs, written notes, and multimodal language models.",
+      "The prototype generates personalized prompts from what a person has already captured, treating the journal as a conversation with one's own archive."
+    ],
+    gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
+  },
+  {
+    id: "P05",
+    title: "Warm Stone",
+    tag: "Digital Life Lab",
+    img: "a00f3f01.jpg",
+    blurb: "Research-through-design: how personalized ceramic objects support everyday stress relief through tactile interaction. Accepted to ACM C&C 2026.",
+    href: "projects/warm-stone.html",
+    lede: "Research-through-design: how personalized ceramic objects support everyday stress relief through tactile interaction. Accepted to ACM C&C 2026.",
+    body: [
+      "Warm Stone explores personalized ceramics as everyday companions for stress relief.",
+      "Through participatory design, the project studies how touch, material, and making can support emotion regulation in ordinary moments."
+    ],
+    gallery: ["a00f3f01.jpg", "24d76c3a.jpg", "5d11ddc9.jpg", "fb7d48a7.jpg", "07102c1c.jpg", "c89d1616.jpg", "7dee870e.jpg"]
+  }
+];
+
+const RESEARCH = [
+  {
+    id: "R01",
+    title: "AI-NPC In Game",
+    tag: "University of Amsterdam",
+    img: "0efd0fc1.jpg",
+    blurb: "Graduation project (N=84): how AI-generated NPC dialogue shapes player experience in narrative games.",
+    href: "projects/ai-npc-in-game.html",
+    lede: "Graduation project (N=84): how AI-generated NPC dialogue shapes player experience in narrative games.",
+    body: [
+      "This graduation study examines how AI-generated NPC dialogue affects immersion, engagement, and the player's sense of autonomy.",
+      "With 84 participants, the work looks at social presence in narrative games and what changes when a character can answer in unscripted language."
+    ],
+    gallery: ["0efd0fc1.jpg", "dbe5952f.jpg", "5183631a.jpg"]
+  },
+  {
+    id: "R02",
+    title: "Video Game & Anger Control",
+    tag: "University of Amsterdam",
+    img: "82eae92f.jpg",
+    blurb: "A quantitative study (N=126) on why game difficulty alone cannot explain players' anger.",
+    href: "projects/videogame-anger-control.html",
+    lede: "A quantitative study (N=126) on why game difficulty alone cannot explain players' anger.",
+    body: [
+      "The study asks why difficulty alone is a weak explanation for player anger.",
+      "With 126 participants, it looks at game experience and anger regulation together, treating frustration as more than a difficulty setting."
+    ],
+    gallery: ["82eae92f.jpg", "e76cfdb2.jpg", "d1457dfa.jpg", "bea65341.jpg"]
+  },
+  {
+    id: "R03",
+    title: "Empathy & Thai Elephant Protection",
+    tag: "University of Amsterdam",
+    img: "d9873eb7.jpg",
+    blurb: "A controlled 2×2 experiment (N=159) on narrative perspective, media format, empathy and conservation intention.",
+    href: "projects/thai-elephant-protection.html",
+    lede: "A controlled 2×2 experiment (N=159) on narrative perspective, media format, empathy and conservation intention.",
+    body: [
+      "This experiment tests how narrative perspective and media format shape empathy and the intention to support elephant conservation.",
+      "A 2×2 design with 159 participants compares how a story is told with how willing people are to act afterward."
+    ],
+    gallery: ["d9873eb7.jpg", "83e7e4b9.jpg", "436c42ad.jpg", "3525fdff.jpg", "e6edf31c.jpg", "0210eb93.jpg", "3ecfd608.jpg"]
+  },
+  {
+    id: "R04",
+    title: "Gender & Sports Marketing",
+    tag: "University of Amsterdam",
+    img: "a96941a5.jpg",
+    blurb: "An Instagram-based experiment (N=100) on how visual cues in sports ads shape female users' motivation.",
+    href: "projects/gender-sports-marketing.html",
+    lede: "An Instagram-based experiment (N=100) on how visual cues in sports ads shape female users' motivation.",
+    body: [
+      "The study looks at gender representation in sports advertising and how visual cues on Instagram affect female users' motivation.",
+      "With 100 participants, it examines audience attitudes toward women's sport and the images used to sell it."
+    ],
+    gallery: ["a96941a5.jpg", "43bd9342.jpg", "720f3851.jpg", "35083364.jpg"]
+  }
+];
+
+const LIFE_PHOTOS = [
+  "68da691f.jpg", "9b191e8a.jpg", "e3e1472e.jpg", "0ab4443a.jpg",
+  "dbb82c11.jpg", "c1518877.jpg", "7f5c702e.jpg", "c9a61a26.jpg",
+  "fefa7a54.jpg", "59a08907.jpg", "4e78c1de.jpg", "f9858cd1.jpg"
+];
+
+const SECTIONS = ["profile", "projects", "research", "contact"];
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const state = {
+  drawn: false,
+  open: false,
+  section: "profile",
+  view: "list",
+  spread: 0,
+  itemId: null,
+  turning: false
+};
+
+const els = {
+  leftPage: document.getElementById("left-page"),
+  rightPage: document.getElementById("right-page"),
+  leftNo: document.getElementById("left-no"),
+  rightNo: document.getElementById("right-no"),
+  prev: document.getElementById("prev-page"),
+  next: document.getElementById("next-page"),
+  leaf: document.getElementById("leaf"),
+  live: document.getElementById("live")
+};
+
+function itemsFor(section) {
+  return section === "research" ? RESEARCH : PROJECTS;
+}
+
+function chunk(list, size) {
+  const out = [];
+  for (let i = 0; i < list.length; i += size) out.push(list.slice(i, i + size));
+  return out;
+}
+
+function spreadCount() {
+  if (state.view === "detail") {
+    const item = findItem(state.itemId);
+    const extra = Math.max(0, Math.ceil((item.gallery.length - 1) / 4));
+    return 1 + extra;
+  }
+  if (state.section === "profile") return 2;
+  if (state.section === "contact") return 1;
+  return Math.max(1, chunk(itemsFor(state.section), 4).length);
+}
+
+function findItem(id) {
+  return PROJECTS.concat(RESEARCH).find((item) => item.id === id);
+}
+
+function pageNumbers() {
+  const base = SECTIONS.indexOf(state.section) * 10 + state.spread * 2 + 1;
+  return [String(base).padStart(2, "0"), String(base + 1).padStart(2, "0")];
+}
+
+function printPhoto(src, alt) {
+  return `<figure class="print"><span class="tape"></span><img src="${src}" alt="${alt}"></figure>`;
+}
+
+function entryButton(item) {
+  return `<button class="entry" data-open="${item.id}">
+    ${printPhoto(item.img, item.title)}
+    <span>
+      <span class="kicker">${item.id} · ${item.tag}</span>
+      <h3>${item.title}</h3>
+      <p>${item.blurb}</p>
+      <span class="meta">Open file →</span>
+    </span>
+  </button>`;
+}
+
+function renderProfile(spread) {
+  if (spread === 0) {
+    return {
+      left: `<p class="kicker">01 · Player Profile</p>
+        <h2 class="section-title">About Me</h2>
+        <div class="rule"></div>
+        <p class="body-copy">Hi! I'm Alex. I'm mainly focused on Human–Computer Interaction, especially game interaction. With a background in Entertainment Communication Science and a growing curiosity for AI and sensor-based input, I enjoy creating experiments that respond to how people move and express themselves.</p>
+        <p class="body-copy">This portfolio is a snapshot of those explorations: small prototypes, game ideas, and interactive moments that try to make digital systems feel a little more human.</p>
+        <p class="body-copy">Football player. Founder of Phoenix Football Club, the first Asian women's football community in the Netherlands. Former UNNC Football Varsity Team Captain.</p>`,
+      right: `<p class="kicker">Education · Field notes</p>
+        <h2 class="section-title">A glimpse of my life</h2>
+        <div class="rule"></div>
+        <p class="meta">Communication Science · University of Amsterdam</p>
+        <p class="meta" style="margin-top:6px">Master's · NYU ITP</p>
+        <div class="photo-row">
+          ${LIFE_PHOTOS.slice(0, 4).map((src) => printPhoto(src, "Alex Zhou")).join("")}
+        </div>`
+    };
+  }
+  return {
+    left: `<p class="kicker">Publications</p>
+      <h2 class="section-title">Research notes</h2>
+      <div class="rule"></div>
+      <p class="body-copy"><strong>MindJourney: Personalized Reflective Journaling for Young Adults Through Photos, Notes, and Multimodal LLMs</strong><br>Yu, B., Bruno, S., Zhou, Z., &amp; Ben Allouch, S. — IMWUT, under review</p>
+      <p class="body-copy"><strong>WarmStone: Craft Your Calm with Personalized Ceramics</strong><br>Yu, B., Zhou, Z., Chen, J., Wang, B., &amp; Ben Allouch, S. — ACM Creativity &amp; Cognition 2026, accepted</p>
+      <p class="body-copy">Latest: SKIPPIN' (NYU ITP Winter Show 2026); game projects; research assistant work at the Digital Life Lab; research projects at University of Amsterdam.</p>`,
+    right: `<p class="kicker">Archive photographs</p>
+      <h2 class="section-title">Off the pitch</h2>
+      <div class="rule"></div>
+      <div class="photo-row">
+        ${LIFE_PHOTOS.slice(4, 8).map((src) => printPhoto(src, "Alex Zhou")).join("")}
+      </div>`
+  };
+}
+
+function renderList(section, spread) {
+  const pages = chunk(itemsFor(section), 4);
+  const group = pages[spread] || [];
+  const leftItems = group.slice(0, 2);
+  const rightItems = group.slice(2, 4);
+  const label = section === "research" ? "03 · Research" : "02 · Projects";
+  const title = section === "research" ? "Field studies" : "Match files";
+  return {
+    left: `<p class="kicker">${label}</p>
+      <h2 class="section-title">${title}</h2>
+      <div class="rule"></div>
+      ${leftItems.map(entryButton).join("") || `<p class="body-copy">No further files on this page.</p>`}`,
+    right: `<p class="kicker">${label}</p>
+      <h2 class="section-title">Continued</h2>
+      <div class="rule"></div>
+      ${rightItems.map(entryButton).join("") || `<p class="body-copy">Turn back for the remaining files, or open a printed photograph to read the full case.</p>`}`
+  };
+}
+
+function renderContact() {
+  return {
+    left: `<p class="kicker">04 · Contact</p>
+      <h2 class="section-title">Get in touch</h2>
+      <div class="rule"></div>
+      <p class="body-copy">Please reach out if you have anything to say to me!</p>
+      <a class="contact-mail" href="mailto:laterdaysamigo1@gmail.com">laterdaysamigo1@gmail.com</a>`,
+    right: `<p class="kicker">Correspondence</p>
+      <h2 class="section-title">Notes</h2>
+      <div class="rule"></div>
+      <p class="body-copy">For project conversations, research collaboration, or a match on the pitch, email is the surest line.</p>
+      <p class="meta" style="margin-top:16px">Alex Zhou · New York</p>`
+  };
+}
+
+function renderDetail(spread) {
+  const item = findItem(state.itemId);
+  if (spread === 0) {
+    return {
+      left: `<p class="kicker">${item.id} · ${item.tag}</p>
+        <div class="case-photo">${printPhoto(item.img, item.title)}</div>
+        <h2 class="case-title">${item.title}</h2>
+        <p class="meta">${item.lede}</p>`,
+      right: `<p class="kicker">Case file</p>
+        <h2 class="section-title">Notes</h2>
+        <div class="rule"></div>
+        ${item.body.map((p) => `<p class="body-copy">${p}</p>`).join("")}
+        ${item.extra ? `<p class="body-copy"><a class="archival-link" href="${item.extra.href}">${item.extra.text}</a></p>` : ""}
+        <a class="archival-link" href="${item.href}">Open original project page →</a>`
+    };
+  }
+  const start = 1 + (spread - 1) * 4;
+  const shots = item.gallery.slice(start, start + 4);
+  const leftShots = shots.slice(0, 2);
+  const rightShots = shots.slice(2, 4);
+  return {
+    left: `<p class="kicker">${item.title} · Gallery</p>
+      <h2 class="section-title">Prints</h2>
+      <div class="rule"></div>
+      <div class="gallery-strip">${leftShots.map((src) => printPhoto(src, item.title)).join("")}</div>`,
+    right: `<p class="kicker">${item.title} · Gallery</p>
+      <h2 class="section-title">Continued</h2>
+      <div class="rule"></div>
+      <div class="gallery-strip">${rightShots.map((src) => printPhoto(src, item.title)).join("") || `<p class="body-copy">End of file.</p>`}</div>
+      <a class="archival-link" href="${item.href}">Open original project page →</a>`
+  };
+}
+
+function currentSpread() {
+  if (state.view === "detail") return renderDetail(state.spread);
+  if (state.section === "profile") return renderProfile(state.spread);
+  if (state.section === "contact") return renderContact();
+  return renderList(state.section, state.spread);
+}
+
+function paint() {
+  const spread = currentSpread();
+  const [leftNo, rightNo] = pageNumbers();
+  els.leftPage.innerHTML = spread.left;
+  els.rightPage.innerHTML = spread.right;
+  els.leftNo.textContent = leftNo;
+  els.rightNo.textContent = rightNo;
+  document.querySelectorAll(".tab").forEach((tab) => {
+    const on = tab.dataset.tab === state.section;
+    tab.classList.toggle("active", on);
+    tab.setAttribute("aria-selected", on ? "true" : "false");
+  });
+  const onMobileRight = document.body.classList.contains("mobile-right");
+  const atFirstPage = state.view === "list" && state.section === "profile" && state.spread === 0 && !onMobileRight;
+  const atLastPage = state.view === "list" && state.section === "contact" && state.spread >= spreadCount() - 1 && (!isMobile() || onMobileRight);
+  els.prev.disabled = atFirstPage;
+  els.next.disabled = atLastPage;
+  bindEntries();
+  const title = state.view === "detail" ? findItem(state.itemId).title : state.section;
+  els.live.textContent = `${title}, pages ${leftNo} and ${rightNo}`;
+}
+
+function bindEntries() {
+  document.querySelectorAll("[data-open]").forEach((btn) => {
+    btn.addEventListener("click", () => openDetail(btn.dataset.open));
+  });
+}
+
+function isMobile() {
+  return window.matchMedia("(max-width: 980px)").matches;
+}
+
+function setSection(section, spread = 0) {
+  state.section = section;
+  state.view = "list";
+  state.itemId = null;
+  state.spread = spread;
+  document.body.classList.remove("mobile-right");
+}
+
+function openDetail(id) {
+  const item = findItem(id);
+  state.section = PROJECTS.some((p) => p.id === id) ? "projects" : "research";
+  state.view = "detail";
+  state.itemId = id;
+  state.spread = 0;
+  document.body.classList.remove("mobile-right");
+  turn("forward");
+}
+
+function drawCard() {
+  if (state.drawn) return;
+  state.drawn = true;
+  document.body.classList.add("drawn");
+  const scene = document.getElementById("card-scene");
+  scene.removeAttribute("role");
+  scene.removeAttribute("tabindex");
+  scene.setAttribute("aria-label", "Alex Zhou player card");
+  window.setTimeout(openDossier, reduceMotion ? 0 : 980);
+}
+
+function openDossier() {
+  if (state.open) return;
+  state.open = true;
+  document.body.classList.add("open");
+  const hash = (location.hash || "").replace("#", "");
+  if (hash === "work" || hash === "projects") setSection("projects");
+  else if (SECTIONS.includes(hash)) setSection(hash);
+  else setSection("profile");
+  paint();
+  document.querySelector(".tab.active")?.focus({ preventScroll: true });
+}
+
+function resetDraw() {
+  state.drawn = false;
+  state.open = false;
+  state.turning = false;
+  setSection("profile");
+  document.body.classList.remove("drawn", "open", "mobile-right");
+  const scene = document.getElementById("card-scene");
+  scene.setAttribute("role", "button");
+  scene.setAttribute("tabindex", "0");
+  scene.setAttribute("aria-label", "Draw the Alex Zhou player card");
+  scene.focus({ preventScroll: true });
+}
+
+function turn(direction, after) {
+  if (state.turning) return;
+  const go = () => {
+    if (after) after();
+    paint();
+  };
+  if (reduceMotion || !state.open) {
+    go();
+    return;
+  }
+  state.turning = true;
+  els.leaf.classList.remove("forward", "backturn", "flip", "on");
+  void els.leaf.offsetWidth;
+  els.leaf.classList.add("on", direction === "back" ? "backturn" : "forward");
+  requestAnimationFrame(() => els.leaf.classList.add("flip"));
+  window.setTimeout(go, 280);
+  window.setTimeout(() => {
+    els.leaf.classList.remove("on", "flip", "forward", "backturn");
+    state.turning = false;
+  }, 740);
+}
+
+function goNext() {
+  if (!state.open) return;
+  if (isMobile() && !document.body.classList.contains("mobile-right")) {
+    turn("forward", () => document.body.classList.add("mobile-right"));
+    return;
+  }
+  if (state.spread < spreadCount() - 1) {
+    turn("forward", () => {
+      state.spread += 1;
+      document.body.classList.remove("mobile-right");
+    });
+    return;
+  }
+  if (state.view === "detail") {
+    turn("forward", () => {
+      setSection(state.section, 0);
+    });
+    return;
+  }
+  const idx = SECTIONS.indexOf(state.section);
+  if (idx < SECTIONS.length - 1) {
+    turn("forward", () => setSection(SECTIONS[idx + 1]));
+  }
+}
+
+function goPrev() {
+  if (!state.open) return;
+  if (isMobile() && document.body.classList.contains("mobile-right")) {
+    turn("back", () => document.body.classList.remove("mobile-right"));
+    return;
+  }
+  if (state.spread > 0) {
+    turn("back", () => {
+      state.spread -= 1;
+      if (isMobile()) document.body.classList.add("mobile-right");
+    });
+    return;
+  }
+  if (state.view === "detail") {
+    turn("back", () => setSection(state.section, 0));
+    return;
+  }
+  const idx = SECTIONS.indexOf(state.section);
+  if (idx > 0) {
+    turn("back", () => {
+      const prev = SECTIONS[idx - 1];
+      setSection(prev, spreadCountFor(prev) - 1);
+      if (isMobile()) document.body.classList.add("mobile-right");
+    });
+  }
+}
+
+function spreadCountFor(section) {
+  if (section === "profile") return 2;
+  if (section === "contact") return 1;
+  return Math.max(1, chunk(itemsFor(section), 4).length);
+}
+
+function chooseSection(section) {
+  if (!state.drawn) drawCard();
+  if (!state.open) {
+    openDossier();
+  }
+  if (state.section === section && state.view === "list" && state.spread === 0) {
+    paint();
+    return;
+  }
+  const forward = SECTIONS.indexOf(section) >= SECTIONS.indexOf(state.section);
+  turn(forward ? "forward" : "back", () => setSection(section));
+}
+
+document.getElementById("card-scene").addEventListener("click", () => {
+  if (!state.drawn) drawCard();
+});
+document.getElementById("card-scene").addEventListener("keydown", (e) => {
+  if ((e.key === "Enter" || e.key === " ") && !state.drawn) {
+    e.preventDefault();
+    drawCard();
+  }
+});
+document.querySelectorAll(".hit, .tab").forEach((el) => {
+  el.addEventListener("click", (e) => {
+    e.stopPropagation();
+    chooseSection(el.dataset.tab);
+  });
+});
+document.getElementById("draw-again").addEventListener("click", resetDraw);
+els.prev.addEventListener("click", goPrev);
+els.next.addEventListener("click", goNext);
+
+document.addEventListener("keydown", (e) => {
+  if (!state.open) return;
+  if (e.key === "ArrowRight") { e.preventDefault(); goNext(); }
+  if (e.key === "ArrowLeft") { e.preventDefault(); goPrev(); }
+  if (e.key === "Escape" && state.view === "detail") {
+    turn("back", () => setSection(state.section, 0));
+  }
+});
+
+paint();
