@@ -262,8 +262,8 @@ body.open .right{display:flex}
 }
 
 .kicker{
-  font-family:var(--stamp);
-  font-size:12px;letter-spacing:.18em;
+  font-family:var(--mono);
+  font-size:10px;letter-spacing:.14em;
   color:var(--muted);
   text-transform:uppercase;
 }
@@ -320,7 +320,7 @@ h2.section-title{
   letter-spacing:.03em;
   margin:2px 0 4px;
 }
-.entry p{font-size:12px;line-height:1.45;color:#3d362c}
+.entry p{font-size:13px;line-height:1.4;color:#3d362c;font-style:italic}
 .entry .meta{margin-top:6px}
 
 .photo-row{

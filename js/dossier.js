@@ -1,10 +1,10 @@
 const PROJECTS = [
   {
     id: "P01",
-    title: "WarmStone — Craft Your Calm with Personalized Ceramics",
-    tag: "HCI Researcher & Participatory Designer · Digital Life Lab",
+    title: "WarmStone",
+    tag: "Digital Life Lab · ACM C&C 2026",
     img: "a00f3f01.jpg",
-    blurb: "Personalized ceramics, co-designed with participants, that support everyday emotion regulation through touch.",
+    blurb: "Ceramics for everyday calm.",
     href: "projects/warm-stone.html",
     lede: "Personalized ceramics, co-designed with participants, that support everyday emotion regulation through touch.",
     body: [
@@ -16,10 +16,10 @@ const PROJECTS = [
   },
   {
     id: "P02",
-    title: "MindJourney — AI-powered Reflective Journaling",
-    tag: "HCI Researcher & UX Researcher · Digital Life Lab",
+    title: "MindJourney",
+    tag: "Digital Life Lab · IMWUT",
     img: "5f73e4cf.jpg",
-    blurb: "An AI journaling tool that turns photos and notes into personalized prompts for reflection.",
+    blurb: "AI journaling for reflection.",
     href: "projects/mind-journey.html",
     lede: "An AI journaling tool that turns photos and notes into personalized prompts for reflection.",
     body: [
@@ -33,7 +33,7 @@ const PROJECTS = [
     title: "SKIPPIN'",
     tag: "NYU ITP · Winter Show 2026",
     img: "skippin-main.jpg",
-    blurb: "An embodied stone-skipping game: throw a real stone, and each ripple adds a tree ring that slowly wraps a written worry. With Amanda Wang.",
+    blurb: "Skip a stone, heal a worry.",
     href: "projects/skippin.html",
     lede: "Throw a real stone, and each ripple adds a tree ring that slowly wraps a written worry.",
     body: [
@@ -45,10 +45,10 @@ const PROJECTS = [
     gallery: ["skippin-main.jpg", "skippin-setup.jpg", "skippin-visual.jpg"]
   },  {
     id: "P04",
-    title: "Anytime Anywhere — The Clock",
+    title: "The Clock",
     tag: "Interactive Installation · NYU ITP Hypercinema",
     img: "the-clock-cover.jpg",
-    blurb: "Turn a physical clock hand and step into another city: an installation about time zones, distance and homesickness.",
+    blurb: "Turn the clock, visit home.",
     href: "https://app.notion.com/p/Final-Anytime-Anywhere-The-Clock-43895f6db732803f948fe0fe0553d1db",
     lede: "Turn a physical clock hand and step, as a glowing silhouette, into another city.",
     body: [
@@ -63,7 +63,7 @@ const PROJECTS = [
     title: "Offside Dream",
     tag: "Game Projects",
     img: "33133eec.jpg",
-    blurb: "An AI-driven narrative game that analyzes player input to shape relational decision-making in the context of women's football and structural inequality.",
+    blurb: "Women's football, your choices.",
     href: "projects/offside-dream.html",
     lede: "An AI-driven women's football narrative game where your choices shape teammates, matches and story.",
     body: [
@@ -76,7 +76,7 @@ const PROJECTS = [
     title: "Answer Campus",
     tag: "Narrative Game · NERDLab, University of Miami",
     img: "answer-campus-2.jpg",
-    blurb: "It's your first year of college. Can you make friends while navigating difficult conversations?",
+    blurb: "First year, difficult conversations.",
     href: "https://nerdlab.itch.io/answer-campus",
     lede: "A branching narrative game about identity, belonging and the difficult conversations of first-year college life.",
     body: [
@@ -91,7 +91,7 @@ const PROJECTS = [
     title: "Digital Ukulele",
     tag: "Physical Computing · NYU ITP",
     img: "ukulele-cover.jpeg",
-    blurb: "A playable electronic ukulele: four physical buttons as strings, a sliding potentiometer for pitch.",
+    blurb: "A playable electronic ukulele.",
     href: "https://vimeo.com/1258117895",
     lede: "A playable electronic ukulele with button strings and a sliding pitch control, built with Arduino and p5.js.",
     body: [
@@ -106,7 +106,7 @@ const PROJECTS = [
     title: "Waste !t",
     tag: "Product · NYU UXC Designathon 2026",
     img: "waste!t_cover.png",
-    blurb: "Your time is yours. Waste it however you like. An anti-productivity web prototype for the fragments of time spent waiting online.",
+    blurb: "Waste time, beautifully.",
     href: "https://waste-your-way.base44.app/",
     lede: "An anti-productivity web prototype that turns waiting time into playful interaction.",
     body: [
@@ -118,10 +118,10 @@ const PROJECTS = [
     gallery: ["waste!t_cover.png"]
   },  {
     id: "P09",
-    title: "Winter Show 2026 Official Poster",
+    title: "Winter Show Poster",
     tag: "Visual Design · NYU ITP/IMA",
     img: "wintershow_posters_collection.png",
-    blurb: "Three pigeons with fries, peering through the window at the show. Selected as the official poster for the 2026 NYU ITP/IMA Winter Show.",
+    blurb: "Pigeons peering at the show.",
     href: "https://app.notion.com/p/Winter-Show-2026-Poster-43a95f6db73280809c8df79ce1421959",
     lede: "The official poster for NYU ITP/IMA Winter Show 2026: pigeons peering in at the show.",
     body: [
