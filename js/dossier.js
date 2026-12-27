@@ -504,11 +504,11 @@ function turn(direction, after) {
   void els.leaf.offsetWidth;
   els.leaf.classList.add("on", direction === "back" ? "backturn" : "forward");
   requestAnimationFrame(() => els.leaf.classList.add("flip"));
-  window.setTimeout(go, 280);
+  window.setTimeout(go, 190);
   window.setTimeout(() => {
     els.leaf.classList.remove("on", "flip", "forward", "backturn");
     state.turning = false;
-  }, 740);
+  }, 450);
 }
 
 function goNext() {
@@ -611,3 +611,19 @@ document.addEventListener("keydown", (e) => {
 });
 
 paint();
+
+// Card tilt follows the mouse (before and after drawing)
+const cardScene = document.getElementById("card-scene");
+const card3d = cardScene.querySelector(".card-3d");
+cardScene.addEventListener("mousemove", (e) => {
+  const r = cardScene.getBoundingClientRect();
+  const x = (e.clientX - r.left) / r.width - .5;
+  const y = (e.clientY - r.top) / r.height - .5;
+  const base = state.drawn ? 180 : 0;
+  card3d.style.transition = "transform .15s ease-out";
+  card3d.style.transform = `rotateY(${base + x * 18}deg) rotateX(${-y * 12}deg)`;
+});
+cardScene.addEventListener("mouseleave", () => {
+  card3d.style.transition = "";
+  card3d.style.transform = "";
+});

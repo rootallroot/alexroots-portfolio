@@ -379,7 +379,7 @@ h2.section-title{
   z-index:5;
 }
 .leaf.on{opacity:1}
-.leaf.flip{transition:transform .72s cubic-bezier(.4,.02,.2,1)}
+.leaf.flip{transition:transform .42s cubic-bezier(.25,.7,.3,1)}
 .leaf.forward.flip{transform:rotateY(-180deg)}
 .leaf.backturn{left:0;right:auto;transform-origin:right center}
 .leaf.backturn.flip{transform:rotateY(180deg)}
@@ -395,7 +395,7 @@ h2.section-title{
   background:linear-gradient(90deg, rgba(0,0,0,.18), transparent 40%);
   opacity:0;
 }
-.leaf.flip .shade{opacity:1;transition:opacity .72s}
+.leaf.flip .shade{opacity:1;transition:opacity .42s}
 
 .sr-only{
   position:absolute;width:1px;height:1px;padding:0;margin:-1px;
@@ -457,3 +457,8 @@ body:after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opac
 
 .body-copy,.entry p,.meta,.bio{letter-spacing:-.02em}
 .entry{margin-bottom:34px}
+
+.dossier{transform:perspective(1600px) rotateX(2deg) rotateY(-1.5deg);box-shadow:0 30px 60px rgba(0,0,0,.45),0 8px 18px rgba(0,0,0,.35)}
+.entry .print{transition:transform .25s ease,box-shadow .25s ease}
+.entry:hover .print{transform:rotate(0deg) translateY(-4px) scale(1.03);box-shadow:0 14px 24px rgba(40,30,18,.28)}
+.entry:hover h3{text-decoration:underline;text-underline-offset:3px}
