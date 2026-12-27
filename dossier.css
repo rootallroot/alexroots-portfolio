@@ -471,3 +471,7 @@ body.ready .hit{pointer-events:auto;cursor:pointer}
 
 .draw-hint{animation:hintFloat 2.2s ease-in-out infinite}
 @keyframes hintFloat{0%,100%{transform:translateX(-50%) rotate(-4deg) translateY(0)}50%{transform:translateX(-50%) rotate(-2.5deg) translateY(-9px)}}
+
+.entry{align-items:start}
+.print{align-self:start;height:fit-content}
+.gallery-strip,.photo-row{align-items:start}
