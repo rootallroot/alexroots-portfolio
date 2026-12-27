@@ -309,7 +309,7 @@ h2.section-title{
 }
 .entry:nth-child(even) .print{transform:rotate(1.6deg)}
 .print img{
-  width:100%;height:108px;object-fit:cover;
+  width:100%;height:auto;
   background:#d8d0be;
 }
 .print .tape{
@@ -330,10 +330,10 @@ h2.section-title{
 .photo-row{
   display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;
 }
-.photo-row .print img{height:110px}
+.photo-row .print img{height:auto}
 
 .case-photo .print{transform:rotate(-1deg);padding-bottom:18px}
-.case-photo .print img{height:260px}
+.case-photo .print img{height:auto;max-height:340px;object-fit:contain}
 .case-title{
   font-family:var(--stamp);
   font-size:22px;
@@ -342,7 +342,7 @@ h2.section-title{
 .gallery-strip{
   display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;
 }
-.gallery-strip .print img{height:175px}
+.gallery-strip .print img{height:auto}
 
 .contact-mail{
   display:inline-block;margin-top:12px;
