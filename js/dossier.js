@@ -295,9 +295,9 @@ function renderProfile(spread) {
       left: `<p class="kicker">01 · Player Profile</p>
         <h2 class="section-title">About Me</h2>
         <div class="rule"></div>
-        <p class="body-copy">Hi, I'm Alex. I study HCI at NYU ITP and make games and interactive things people can touch, move with, and feel something from.</p>
+        <p class="body-copy">Hi, I'm Alex! I'm a human-computer interaction (HCI) researcher and designer at <a href="https://itp.nyu.edu/itp/" target="_blank" rel="noopener">NYU ITP</a>. I make games, playful physical interfaces, and interactive experiences to explore human emotions and how we connect with the world around us.</p>
         <p class="body-copy">Before New York: Communication Science at the University of Amsterdam, research at the Digital Life Lab.</p>
-        <p class="body-copy">Also a footballer. I founded Phoenix Football Club, the first Asian women's football community in the Netherlands.</p>`,
+        <p class="body-copy">Also a footballer, hiphop dancer, climber, tattoo artist. I founded Phoenix Football Club, the first Asian women's football community in the Netherlands.</p>`,
       right: `<p class="kicker">Education · Field notes</p>
         <h2 class="section-title">A glimpse of my life</h2>
         <div class="rule"></div>
