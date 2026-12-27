@@ -95,6 +95,22 @@ const PROJECTS = [
   },
   {
     id: "P07",
+    title: "Winter Show 2026 Official Poster",
+    tag: "Visual Design · NYU ITP/IMA",
+    img: "wintershow_posters_collection.png",
+    blurb: "Three pigeons with fries, peering through the window at the show. Selected as the official poster for the 2026 NYU ITP/IMA Winter Show.",
+    href: "https://app.notion.com/p/Winter-Show-2026-Poster-43a95f6db73280809c8df79ce1421959",
+    lede: "Official poster design for the 2026 NYU ITP/IMA Winter Show, from concept and visual design to a full cross-platform campaign system.",
+    body: [
+      "Concept: pigeons are always peering through the classroom windows at 370 Jay Street. Do they want to come to class? They definitely want to see the Winter Show. I cast three curious pigeons, fries in hand, as the audience outside the exhibition window.",
+      "Graphic design in Figma, Illustrator and Photoshop: photo cutouts, black-and-white collage, halftone and grain textures, bold yellow typography, evolving from saturated cartoon illustration to vintage cut-paper and Risograph print language.",
+      "Cross-platform extension: Instagram post and story, official website, Eventbrite, landscape and portrait digital signage, lobby video wall, plus a 30-second looping motion poster. Selected as the official Winter Show 2026 poster."
+    ],
+    extra: { label: "Process", href: "https://app.notion.com/p/Winter-Show-2026-Poster-43a95f6db73280809c8df79ce1421959", text: "Design process on Notion" },
+    gallery: ["wintershow_posters_collection.png"]
+  },
+  {
+    id: "P08",
     title: "Drunk Date Simulator",
     tag: "Game Projects",
     img: "18888cac.jpg",
@@ -108,7 +124,7 @@ const PROJECTS = [
     gallery: ["18888cac.jpg", "f831943b.jpg", "2e6eb479.jpg", "1062fda0.jpg", "265bdd65.jpg"]
   },
   {
-    id: "P08",
+    id: "P09",
     title: "Mind Journey",
     tag: "Digital Life Lab",
     img: "5f73e4cf.jpg",
@@ -122,7 +138,7 @@ const PROJECTS = [
     gallery: ["5f73e4cf.jpg", "5011885b.jpg", "4e384d07.jpg", "496dfd24.jpg", "7d1fd10b.jpg", "783d02ca.jpg", "88ca1c77.jpg", "158a0a16.jpg", "6426b3ff.jpg"]
   },
   {
-    id: "P09",
+    id: "P10",
     title: "Warm Stone",
     tag: "Digital Life Lab",
     img: "a00f3f01.jpg",
