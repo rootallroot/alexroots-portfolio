@@ -6,13 +6,14 @@
   <title>Alex Zhou — Player Card</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="dossier.css">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Fira+Sans:wght@400;500;600&family=IM+Fell+English+SC&family=Special+Elite&family=Tagesschrift&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dossier.css?v=fix6">
 </head>
 <body>
   <div class="stadium" aria-hidden="true"></div>
 
   <button class="draw-again" id="draw-again" type="button">← Draw Again</button>
+  <button class="enter-portfolio" id="enter-portfolio" type="button">Enter Portfolio →</button>
 
   <main class="stage">
     <section class="left" aria-label="Player card">
@@ -23,9 +24,11 @@
           <div class="card-face card-back" aria-hidden="true">
             <img class="mark-logo" src="logo.png" alt="">
             <span>est. 2026 · New York</span>
+            <span class="card-shine" aria-hidden="true"></span>
           </div>
           <div class="card-face card-front">
             <img src="assets/player-card.png" alt="Alex Zhou football player card, age 24, NYU">
+            <span class="card-shine" aria-hidden="true"></span>
             <button class="hit hit-profile" type="button" data-tab="profile" aria-label="01 Profile"></button>
             <button class="hit hit-projects" type="button" data-tab="projects" aria-label="02 Projects"></button>
             <button class="hit hit-research" type="button" data-tab="research" aria-label="03 Research"></button>
@@ -46,18 +49,32 @@
           <button class="tab" type="button" role="tab" data-tab="contact" aria-selected="false">04 Contact</button>
         </div>
 
-        <button class="edge prev" id="prev-page" type="button" aria-label="Previous page">‹</button>
-        <button class="edge next" id="next-page" type="button" aria-label="Next page">›</button>
+        <button class="edge prev" id="prev-page" type="button" aria-label="Previous page">
+          <svg viewBox="0 0 78 34" aria-hidden="true">
+            <path d="M70 18.5c-14.2-1.8-29.4 1.6-46.8-.4-5.2-.6-10.4.4-16.2 1.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M18.4 8.2c-4.6 4.2-8.8 7.6-12.6 10.4 4.2 2.2 8.6 5.8 13.4 10.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="edge next" id="next-page" type="button" aria-label="Next page">
+          <svg viewBox="0 0 78 34" aria-hidden="true">
+            <path d="M8 17.2c15.4 1.6 30.2-1.8 47.6.6 5 .7 10.2-.2 15.4-1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M59.2 7.6c4.8 4 9.2 7.4 13.2 10.2-4.4 2.4-8.8 6.2-13.8 11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
 
         <div class="book">
           <div class="cover" aria-hidden="true"></div>
+          <div class="sheet sheet-back" aria-hidden="true"></div>
+          <div class="sheet sheet-mid" aria-hidden="true"></div>
           <div class="spread">
             <article class="page left-page">
+              <div class="fold" aria-hidden="true"></div>
               <div class="page-inner" id="left-page"></div>
               <div class="page-no" id="left-no">01</div>
             </article>
             <div class="spine" aria-hidden="true"></div>
             <article class="page right-page">
+              <div class="fold fold-right" aria-hidden="true"></div>
               <div class="page-inner" id="right-page"></div>
               <div class="page-no" id="right-no">02</div>
             </article>
@@ -66,12 +83,15 @@
             <div class="face recto"><span class="shade"></span></div>
             <div class="face verso"></div>
           </div>
+          <button class="page-corner prev" id="corner-prev" type="button" aria-label="Drag the page corner to go back"></button>
+          <button class="page-corner next" id="corner-next" type="button" aria-label="Drag the page corner to turn the page"></button>
         </div>
+        <p class="pager" id="pager" hidden></p>
       </div>
     </section>
   </main>
 
   <div class="sr-only" id="live" aria-live="polite"></div>
-  <script src="js/dossier.js"></script>
+  <script src="js/dossier.js?v=fix6"></script>
 </body>
 </html>
